@@ -1,0 +1,8 @@
+.vin-decoder__message {
+	font-size: var(--fs-sm);
+	color: var(--color-muted);
+	background: var(--color-surface-sunken);
+	border-radius: var(--radius-sm);
+	padding: var(--space-2) var(--space-3);
+	margin-top: var(--space-6);
+}

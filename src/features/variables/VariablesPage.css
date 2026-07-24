@@ -1,0 +1,23 @@
+.variables-search__label {
+	display: block;
+	font-family: var(--font-mono);
+	font-size: var(--fs-sm);
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--color-muted);
+	margin-bottom: var(--space-2);
+}
+
+.variables-search__input {
+	width: 100%;
+	max-width: 360px;
+	margin-bottom: var(--space-6);
+}
+
+.variables-group {
+	margin-bottom: var(--space-8);
+
+	& h2 {
+		margin-bottom: var(--space-3);
+	}
+}

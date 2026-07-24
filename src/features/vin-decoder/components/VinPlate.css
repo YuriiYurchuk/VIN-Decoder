@@ -1,0 +1,43 @@
+.vin-plate {
+	margin-top: var(--space-6);
+	background: var(--color-ink);
+	color: #fff;
+	border-radius: var(--radius);
+	padding: var(--space-6);
+	overflow-x: auto;
+}
+
+.vin-plate__code {
+	display: flex;
+	gap: 0.4em;
+	width: max-content;
+}
+
+.vin-plate__group {
+	display: flex;
+	flex-direction: column;
+}
+
+.vin-plate__segment {
+	font-family: var(--font-mono);
+	font-size: clamp(1.1rem, 0.9rem + 1.4vw, 2rem);
+	letter-spacing: 0.04em;
+	white-space: nowrap;
+	text-align: center;
+	padding: 0.15em 0.3em;
+	border-radius: 4px;
+	background: rgba(255, 255, 255, 0.07);
+}
+
+.vin-plate__group:nth-child(1) .vin-plate__segment,
+.vin-plate__group:nth-child(3) .vin-plate__segment {
+	background: rgba(255, 255, 255, 0.14);
+}
+
+.vin-plate__label {
+	margin-top: var(--space-2);
+	font-family: var(--font-body);
+	font-size: var(--fs-sm);
+	color: rgba(255, 255, 255, 0.55);
+	text-align: center;
+}

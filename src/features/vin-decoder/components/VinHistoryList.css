@@ -1,0 +1,37 @@
+.vin-history {
+	margin-top: var(--space-6);
+
+	& h2 {
+		font-family: var(--font-mono);
+		font-size: var(--fs-sm);
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: var(--color-muted);
+	}
+
+	& ul {
+		list-style: none;
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-2);
+		padding: 0;
+		margin: var(--space-2) 0 0;
+	}
+
+	& button {
+		background: var(--color-surface);
+		color: var(--color-ink);
+		border-color: var(--color-border);
+		font-family: var(--font-mono);
+		font-size: var(--fs-sm);
+		font-weight: 500;
+		padding: 0.4rem 0.75rem;
+
+		&:hover {
+			border-color: var(--color-accent);
+			color: var(--color-accent);
+			opacity: 1;
+		}
+	}
+}

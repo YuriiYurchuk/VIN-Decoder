@@ -1,0 +1,29 @@
+.vin-results {
+	margin: var(--space-4) 0 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: var(--space-3);
+}
+
+.vin-results__item {
+	background: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-sm);
+	padding: var(--space-3);
+	min-width: 0;
+
+	& dt {
+		font-size: var(--fs-sm);
+		color: var(--color-muted);
+		margin-bottom: var(--space-1);
+	}
+
+	& dd {
+		margin: 0;
+		font-weight: 600;
+	}
+}
+
+.vin-results__empty {
+	margin-top: var(--space-4);
+}
